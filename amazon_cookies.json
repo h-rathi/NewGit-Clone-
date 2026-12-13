@@ -15,7 +15,7 @@
             "value": "A2Fnx39B30Uou7sL_rgZIrM",
             "domain": ".amazon-adsystem.com",
             "path": "/",
-            "expires": 1814415669.539546,
+            "expires": 1814409382.413841,
             "httpOnly": true,
             "secure": true,
             "sameSite": "None"
@@ -25,7 +25,7 @@
             "value": "0",
             "domain": ".amazon-adsystem.com",
             "path": "/",
-            "expires": 1831609269.539603,
+            "expires": 1831689382.413899,
             "httpOnly": true,
             "secure": true,
             "sameSite": "None"
@@ -353,16 +353,6 @@
             "httpOnly": true,
             "secure": true,
             "sameSite": "Lax"
-        },
-        {
-            "name": "CMPS",
-            "value": "1461",
-            "domain": ".casalemedia.com",
-            "path": "/",
-            "expires": 1797122767.127528,
-            "httpOnly": false,
-            "secure": true,
-            "sameSite": "None"
         },
         {
             "name": "tuuid_lu",
@@ -699,41 +689,31 @@
             "sameSite": "None"
         },
         {
-            "name": "session-token",
-            "value": "TjQZqmFFOM3jYBNOXQELGNOe2jqKNiY8CR/kLQOV0ekKC4+upPp/qw9DUqr8SXyXeKah4l4sbFCJKgqRirQVJMqiegBIYS9uOO533Lev2kI3EJfGXVktHu11y/AxmoC6nm43emlc0dRM7rRHP1JxbrGcPr26Q69iI9Ae2UmsiFwsqOm4z/w3aFPUeaXKeiSaZjw8wL8cWdarHcxZZzm2ZE2jqC1rvwRf",
-            "domain": ".amazon.com",
-            "path": "/",
-            "expires": 1828585037.480553,
-            "httpOnly": false,
-            "secure": true,
-            "sameSite": "Lax"
-        },
-        {
             "name": "csm-hit",
-            "value": "tb:s-HSRV8EF0KV3VKV2DVT0E|1797049267222&t:1797049268627&adb:adblk_no",
+            "value": "tb:s-3Z90QJYST5TAFTMAYDH9|1797129379727&t:1797129381497&adb:adblk_no",
             "domain": "www.amazon.com",
             "path": "/",
-            "expires": 1827289268,
+            "expires": 1827369381,
             "httpOnly": false,
             "secure": false,
             "sameSite": "Lax"
         },
         {
             "name": "rxc",
-            "value": "AKgeWqiNgY1CRLUYUz0",
+            "value": "AKgeWqjwTo9CRLUYyTA",
             "domain": "www.amazon.com",
             "path": "/",
-            "expires": 1797135687.957483,
+            "expires": 1797215802.916339,
             "httpOnly": false,
             "secure": false,
             "sameSite": "Lax"
         },
         {
-            "name": "cmc",
-            "value": "UoqYSeo5342jaDwYEPOkTCRCYCf+1vCMD2OKLtSPLiv22RYIdHqFbVDjqOV4Ami/FmJPBLoSu+x0MJMtqMX7vdpbOKiRu5UoygnkRPbIgOlWMMcA0zJqraV1QCM2ZcGH3gKl5cMzsFUiGq/8hJ0d8HQHP4TSBjlx3PpCS+BYf6aAD8De1TkoBZtv",
+            "name": "session-token",
+            "value": "3uE+B9OxcccMcmLwPxXuaQeL+66pB2n5lSB1+MW/aa5t8yDA3FJMJLSU/fQ+wQFIf8dCq5oKXoHfqLmTo0/aGdwHhLoZ6ZMTZ84ACKC+jfgifyeGdLeUQ9GvupHkTpTb5pLQ/HkOhU/HqNYzJg55Vw7cYLLjzq6S7ghg47BcVVCpT6r46hRuNh/nf2U8Xn8hnRrUzQJZaYguswkMRNk69u8xf6t6K451",
             "domain": ".amazon.com",
             "path": "/",
-            "expires": 1797049588.312309,
+            "expires": 1828666383.643294,
             "httpOnly": false,
             "secure": true,
             "sameSite": "Lax"
@@ -744,252 +724,72 @@
             "origin": "https://www.amazon.com",
             "localStorage": [
                 {
-                    "name": "aws_waf_token_challenge_attempts",
-                    "value": "{\"attempts\":1,\"lastAttemptTimestamp\":1781483058905}"
-                },
-                {
-                    "name": "csa-ctoken-J6BMBTW64KS3H4MXTTJK",
-                    "value": "1797051911591"
-                },
-                {
-                    "name": "csm-bf",
-                    "value": "[\"HSRV8EF0KV3VKV2DVT0E\",\"0KHKGDWVGCVNSC8Y2SR1\",\"AGV97KR941SS9J4SARGW\",\"XP2301B64NNH521MQ3E6\",\"S04QWNYG0J6RP3GFZRMV\",\"S7FAFMARS8AQ7YWA03VQ\",\"FTSXASBFGQSMQXTXXNNK\",\"1C8X7GXNQ6WB3M8GPV05\",\"RRCVNK9BN69DJYJPNJJ4\",\"GZXN5GJGTN9R6NEZQP1Q\",\"0FFBMQS453A82AW985WR\",\"ZWKAZ3D184HNCRGF2S3W\",\"XPAPVAEA183D3B6V1DNF\",\"8STMZJF25N319T3MC8GQ\",\"KEVX497SMYT1W52MF2FX\",\"01P6MHZAT8YVW4KM95XT\",\"Q22QA9NP14AXQ9S2RJMG\",\"6XH1GTTZ370AD64SCZ55\",\"02T3HP87GHCVPP3TA8AC\",\"ZSZ2YG0TJ006GPPZRQP8\"]"
-                },
-                {
-                    "name": "csa-ctoken-E0EQCAT9T26KMZ95VN96",
-                    "value": "1797052081239"
-                },
-                {
-                    "name": "csa-ctoken-DWJGXXK3VCCVCR14TJ0Y",
-                    "value": "1797051833065"
-                },
-                {
-                    "name": "SWAX:PATC_META_KEY",
-                    "value": "{\"key\":\"_PATC_CONFIG\",\"expiry\":1797049308743}"
-                },
-                {
-                    "name": "csa-ctoken-ZSZ2YG0TJ006GPPZRQP8",
-                    "value": "1797052383713"
-                },
-                {
-                    "name": "csm:adb",
-                    "value": "adblk_no"
-                },
-                {
-                    "name": "csa-ctoken-0EHM3KGG9FZEH3EFY3B7",
-                    "value": "1797052255606"
-                },
-                {
-                    "name": "rx",
-                    "value": "AKgeWqgxaPRPJo5jeGwdRlmyj3SOmKH6IdXy+kNziTHZIwW3/PzcuLzieKw+tVxV5NDBwAN4nd0OiPPtpghNT7QfX1FfaBpOD87y0Coul/cIIrzB1EUZOna49joTmbaeTrhILaJ/+6RyCySQ0u5UCc6UB/hxyBniTdpdT4BD8VauWl5+QJIL7NMQF6/ziUyFyd4Lo+paqSsupSIMD3hKdLnGAchI6KZJthglvZoJ1+daL1Dn2cwqEA7jLcnTdFkPdVLAUseGdXJS37YJZJq0FKbNG2b7CmLyHjrB9mYethU6tBUXDsHBRY/UbBYN3pM1SwsHowPuhIqdJ7uo2jY1EXxXxKVj6ba2dBjkBw8XPu1AV4BCsxN6upSBQJsJB9uK5Fl10dJ4DL9Mmc6yjRAOI3V7tEU5tMihPxW8CCbkn3gtEoqev6qckawDvtIkwg9Sbze00dvAE/rhvSIaKm4WNhdid946YnHGsrf/XqbNYuUff+8DBCEw5+IifcPQrcLzA71IDi4711gXxaqxrApyrp7ZFkvFKvOkg4D6cZc3QFBC7jDYXyJOqHn/Ve27CHWm+kdMQbUiXaNPMS2mdpgRTThHn8Xln4ydfFlgS1SwcVhRz3ucgknqGYyd+z6p6O2IVNih35cBdSkC5z6hE+IzMw"
-                },
-                {
-                    "name": "csa-ctoken-0KHKGDWVGCVNSC8Y2SR1",
-                    "value": "1797052844237"
-                },
-                {
-                    "name": "csa-ctoken-KEVX497SMYT1W52MF2FX",
-                    "value": "1797052508876"
-                },
-                {
-                    "name": "csa-ctoken-HM3BMHGTHE38DESCRHTV",
-                    "value": "1797051729119"
-                },
-                {
-                    "name": "csa-ctoken-VVS27Y0EM3X006V5CZ2J",
-                    "value": "1797052131242"
-                },
-                {
-                    "name": "csa-ctoken-2BG2Q2REPZDGB5EXB0XT",
-                    "value": "1797052205437"
-                },
-                {
-                    "name": "csa-tabbed-browsing",
-                    "value": "{\"lastActive\":{\"visible\":true,\"pid\":\"lljoo5-m1lr7b-czr3a0-bktocy\",\"tid\":\"lljoo5-m1lr7b-czr3a0-bktocy\",\"ent\":{\"rid\":\"Q0231HVWYT3B0TCNX9N6\",\"ety\":\"Detail\",\"esty\":\"Glance\"}},\"lastInteraction\":{},\"time\":1797049268645,\"initialized\":true}"
-                },
-                {
-                    "name": "csa-ctoken-31FQEW6MNH0SKVA8QSB5",
-                    "value": "1797052232450"
-                },
-                {
-                    "name": "csa-ctoken-8PK2R5BEX0Q76D191W2B",
-                    "value": "1797052333112"
-                },
-                {
-                    "name": "aws_waf_referrer",
-                    "value": "{\"referrer\":\"\"}"
-                },
-                {
-                    "name": "csa-ctoken-02T3HP87GHCVPP3TA8AC",
-                    "value": "1797052409410"
-                },
-                {
-                    "name": "csa-ctoken-WJSD7KEG9P2HBV6WF2NK",
-                    "value": "1797051859296"
-                },
-                {
-                    "name": "csa-ctoken-S04QWNYG0J6RP3GFZRMV",
-                    "value": "1797052764088"
-                },
-                {
-                    "name": "awswaf_token_refresh_timestamp",
-                    "value": "1781483059041"
-                },
-                {
-                    "name": "csa-ctoken-3DWP6Y6NMBVZDKA88F2A",
-                    "value": "1797052031990"
-                },
-                {
-                    "name": "csa-ctoken-S7FAFMARS8AQ7YWA03VQ",
-                    "value": "1797052739803"
-                },
-                {
-                    "name": "csa-ctoken-QBGX11CENXQ6Q1GYA00M",
-                    "value": "1797052281076"
-                },
-                {
-                    "name": "csm-hit",
-                    "value": "tb:s-HSRV8EF0KV3VKV2DVT0E|1797049267222&t:1797049268627&adb:adblk_no"
-                },
-                {
-                    "name": "csa-ctoken-Q4F861GC3HPNA3PNJ0M2",
-                    "value": "1797051703078"
-                },
-                {
-                    "name": "csa-ctoken-HSRV8EF0KV3VKV2DVT0E",
-                    "value": "1797052868644"
-                },
-                {
-                    "name": "csa-ctoken-0FFBMQS453A82AW985WR",
-                    "value": "1797052613023"
-                },
-                {
-                    "name": "csa-ctoken-3XG7C9FMN6JJVKJJJVVC",
-                    "value": "1797051807742"
-                },
-                {
                     "name": "_PATC_CONFIG",
                     "value": "{\"patcConfig\":{\"rules\":[{\"id\":\"checkout_byg_desktop_optimistic_qs_t1\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"Personalization_QuantityStepper\"},{\"field\":\"pageType\",\"equals\":\"CheckoutBeforeYouGo\"}]},\"experimentFlags\":[\"isSnappy\"]},{\"id\":\"buy_again_cart_limit_notification_desktop_t1\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"Personalization_BuyAgain\"},{\"field\":\"pageType\",\"equals\":\"BuyAgainPage\"}]},\"experimentFlags\":[\"isEnabledForImportantMessage\"]},{\"id\":\"search_cart_limit_notification_desktop_t1\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"EUIC_AddToCart_Search\"},{\"field\":\"pageType\",\"equals\":\"Search\"}]},\"experimentFlags\":[\"isEnabledForImportantMessage\"]},{\"id\":\"search_desktop_ewc_qs_state_sync\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"EUIC_AddToCart_Search\"},{\"field\":\"pageType\",\"equals\":\"Search\"}]},\"experimentFlags\":[\"isEwcQsStateSyncEnabled\"]},{\"id\":\"sw_desktop_optimistic_qs_t1\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"Cart_SmartWagon_Recommendations\"},{\"field\":\"pageType\",\"equals\":\"ShoppingCartAdd\"}]},\"experimentFlags\":[\"isSnappy\"]},{\"id\":\"typ_desktop_optimistic_qs_t2\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"CheckoutThankYou\"},{\"field\":\"pageType\",\"equals\":\"CheckoutThankYou\"}]},\"experimentFlags\":[\"isEnabledForImportantMessage\",\"isSnappy\"]},{\"id\":\"search_optimistic_qs_enable_animation_desktop\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"EUIC_AddToCart_Search\"},{\"field\":\"pageType\",\"equals\":\"Search\"}]},\"experimentFlags\":[\"isSnappy\",\"isSearchPageSnappyAnimatedDesktop\"]},{\"id\":\"amazon_now_qs_desktop\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"AmazonNow_AddToCart_Search\"},{\"field\":\"pageType\",\"equals\":\"Search\"}]},\"experimentFlags\":[\"isSnappy\"]},{\"id\":\"amazon_now_dp_qs_desktop\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"AmazonNow_AddToCart_DetailPage\"},{\"field\":\"pageType\",\"equals\":\"Detail\"}]},\"experimentFlags\":[\"isSnappy\",\"ENABLE_SNAPPY_QS_WITH_ANIMATION\"]},{\"id\":\"psx_complete_the_set_dp_optimistic_qs_desktop\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"PSX_CompleteTheSet_DetailPage\"},{\"field\":\"pageType\",\"equals\":\"Detail\"}]},\"experimentFlags\":[\"isSnappy\"]},{\"id\":\"hnb_cards_experiment_optimistic_qs_desktop\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"HnB_CardsExperiment\"},{\"field\":\"pageType\",\"equals\":\"Detail\"}]},\"experimentFlags\":[\"isSnappy\"]},{\"id\":\"SEARCH_EUSTORES_PUIS_ATD_STEPPER_V2_MEASUREMENT_1364540__T1_DESKTOP\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"EUIC_AddToCart_Search\"},{\"field\":\"pageType\",\"equals\":\"Search\"}]},\"experimentFlags\":[\"SEARCH_EUSTORES_PUIS_ATD_STEPPER_V2_MEASUREMENT_1364540__T1\"]},{\"id\":\"ccs_ies_search_desktop_snappy_qs_t1\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"CCS_DesktopIES_SearchPage\"},{\"field\":\"pageType\",\"equals\":\"Search\"}]},\"experimentFlags\":[\"isSnappy\"]},{\"id\":\"WWGS_GSX_CART_SIGN_IN_ATC_REPLAY_1505875__T1\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"SiteWideActionExecutor\"}]},\"experimentFlags\":[\"WWGS_GSX_CART_SIGN_IN_ATC_REPLAY_1505875__T1\"]},{\"id\":\"PAX_FIX_DUPLICATE_BIND_IN_SWAX_1509423__C\",\"conditions\":{\"operator\":\"AND\",\"criteria\":[{\"field\":\"clientName\",\"equals\":\"SiteWideActionExecutor\"}]},\"experimentFlags\":[\"PAX_FIX_DUPLICATE_BIND_IN_SWAX_1509423__C\"]}]}}"
                 },
                 {
-                    "name": "rx-pnt",
-                    "value": "1797049266|47"
+                    "name": "aws_waf_token_challenge_attempts",
+                    "value": "{\"attempts\":1,\"lastAttemptTimestamp\":1781483058905}"
                 },
                 {
-                    "name": "csa-ctoken-01P6MHZAT8YVW4KM95XT",
-                    "value": "1797052483250"
-                },
-                {
-                    "name": "csa-ctoken-GZXN5GJGTN9R6NEZQP1Q",
-                    "value": "1797052639055"
-                },
-                {
-                    "name": "csa-ctoken-CAHRTJXEENCNVDPPH970",
-                    "value": "1797051983610"
-                },
-                {
-                    "name": "csa-ctoken-NZ0N7R50JSMJ1FRPQYBM",
-                    "value": "1797052155086"
+                    "name": "csm-bf",
+                    "value": "[\"3Z90QJYST5TAFTMAYDH9\",\"HSRV8EF0KV3VKV2DVT0E\",\"0KHKGDWVGCVNSC8Y2SR1\",\"AGV97KR941SS9J4SARGW\",\"XP2301B64NNH521MQ3E6\",\"S04QWNYG0J6RP3GFZRMV\",\"S7FAFMARS8AQ7YWA03VQ\",\"FTSXASBFGQSMQXTXXNNK\",\"1C8X7GXNQ6WB3M8GPV05\",\"RRCVNK9BN69DJYJPNJJ4\",\"GZXN5GJGTN9R6NEZQP1Q\",\"0FFBMQS453A82AW985WR\",\"ZWKAZ3D184HNCRGF2S3W\",\"XPAPVAEA183D3B6V1DNF\",\"8STMZJF25N319T3MC8GQ\",\"KEVX497SMYT1W52MF2FX\",\"01P6MHZAT8YVW4KM95XT\",\"Q22QA9NP14AXQ9S2RJMG\",\"6XH1GTTZ370AD64SCZ55\",\"02T3HP87GHCVPP3TA8AC\"]"
                 },
                 {
                     "name": "a-font-class",
                     "value": "a-ember a-ember-modern-display a-ember-modern-text a-ember-1-0-0 a-ember-modern-display-1-0-1 a-ember-modern-text-1-0-1"
                 },
                 {
-                    "name": "csa-ctoken-XP2301B64NNH521MQ3E6",
-                    "value": "1797052790954"
-                },
-                {
-                    "name": "csa-ctoken-QQB7TSYQ7VWTJZ729HYD",
-                    "value": "1797051755929"
+                    "name": "SWAX:PATC_META_KEY",
+                    "value": "{\"key\":\"_PATC_CONFIG\",\"expiry\":1797129982184}"
                 },
                 {
                     "name": "amznfbgid",
                     "value": "X39-6080189-7482333:1763975065"
                 },
                 {
-                    "name": "csa-ctoken-7F0X46MFNAX4E7W1VYVV",
-                    "value": "1797052181441"
+                    "name": "csm:adb",
+                    "value": "adblk_no"
                 },
                 {
                     "name": "puff:suppression",
                     "value": "{\"132-6689775-3766256\":{\"disabled\":false,\"suppressUntil\":\"2026-07-06T15:26:02.579Z\",\"suppressionMessage\":\"Customer is unrecognized\"}}"
                 },
                 {
-                    "name": "csa-ctoken-Q22QA9NP14AXQ9S2RJMG",
-                    "value": "1797052460327"
+                    "name": "rx",
+                    "value": "AKgeWqgxaPRPJo5jeGwdRlmyj3SOmKH6IdXy+kNziTHZIwW3/PzcuLzieKw+tVxV5NDBwAN4nd0OiPPtpghNT7QfX1FfaBpOD87y0Coul/cIIrzB1EUZOna49joTmbaeTrhILaJ/+6RyCySQ0u5UCc6UB/hxyBniTdpdT4BD8F6uXlp7RJYJ6d4VF6/+hkmEyd4Lo+paqSsupi4ND3pEdbbIAc9H7KVFuwIr8oQl+7ZCJ1vj2tAyEA7mKMDadVIKd07QE4S0dw8Lz7kVZoGwFqPNH2f+A2L2FjbF6nZf9Sc2yUIGB93LWo7XbhcP2pU4QwsIoxz83MfgOfjNmiYhEndNxKJv7bm6cBDuAg4UIv0LGP1S8nYptIzCD+YXRr7X6kE2nq94TdoPl9bxzRBHfntj7hY3rJf3Mxq3DDDin3ssH4iWuqWRhL1V4qFqjlE/MTu3193dFvXhsCcdLGceMRd+ZZlhYjiAorX+QLyOOZgAKopeFCMx++oiY8PQrcLzA71IDzIplRwXjPWhphFi7dqkCQGgceOumoL6b5c3QFBC7jDYXydSujqkVaH9GHen5F0KGsg4CMYSIS+napARUzhHn8Xln4ydfUVyDBCwPQdBxWCMxA2XA8b4oC6j8e+IStih35cBdSkC5zvsXg"
                 },
                 {
-                    "name": "csa-ctoken-ZWKAZ3D184HNCRGF2S3W",
-                    "value": "1797052587502"
+                    "name": "csa.cajun.xz8l6m-4ytfeq-ty8lzv-jjsi1n",
+                    "value": "{\"events\":[{\"messageId\":\"m3p2fq-f0kw0z-l39w9f-efzpkd\",\"schemaId\":\"csa.InternalCounters.3\",\"c\":{\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.visiblePostRefresh.ALL\":{\"f\":0},\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.visiblePostRefresh.3DPlus\":{\"f\":0},\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalClicks.ALL\":{\"f\":0},\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalClicks.3DPlus\":{\"f\":0},\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalInvalidClicks.ALL\":{\"f\":0},\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalInvalidClicks.3DPlus\":{\"f\":0}},\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"lob\":\"1\",\"producerId\":\"csa\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"schemaId\":\"dpRpcx.CSALoggingSchema.5\",\"eventName\":\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.visiblePostRefresh.ALL\",\"valueToLog\":0,\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"j77i7y-s1bweo-bmdqz2-py8tv0\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"producerId\":\"dp-rpcx\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"meaningful\":\"interactive\",\"url\":\"https://www.amazon.com/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3?crid=2IIQ350CABWC7&keywords=galaxy%2Bz%2Bfold%2B7\",\"server\":\"www.amazon.com\",\"path\":\"/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3\",\"referrer\":\"\",\"title\":\"Amazon.com: Samsung Galaxy Z Fold7 Cell Phone, 512GB AI Smartphone, Unlocked Android, AI Photo Edits, Large Screen, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Blue Shadow : Cell Phones & Accessories\",\"transitionType\":\"hard\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\",\"pageTypeId\":\"B0F7JRKGH1\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"schemaId\":\"dpRpcx.CSALoggingSchema.5\",\"eventName\":\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.visiblePostRefresh.3DPlus\",\"valueToLog\":0,\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"wviwro-z42ijr-p4puil-6kcvij\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"producerId\":\"dp-rpcx\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"meaningful\":\"interactive\",\"url\":\"https://www.amazon.com/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3?crid=2IIQ350CABWC7&keywords=galaxy%2Bz%2Bfold%2B7\",\"server\":\"www.amazon.com\",\"path\":\"/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3\",\"referrer\":\"\",\"title\":\"Amazon.com: Samsung Galaxy Z Fold7 Cell Phone, 512GB AI Smartphone, Unlocked Android, AI Photo Edits, Large Screen, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Blue Shadow : Cell Phones & Accessories\",\"transitionType\":\"hard\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\",\"pageTypeId\":\"B0F7JRKGH1\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"schemaId\":\"dpRpcx.CSALoggingSchema.5\",\"eventName\":\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalClicks.ALL\",\"valueToLog\":0,\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"cw935u-3vc6yh-i8gak9-kv2f5k\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"producerId\":\"dp-rpcx\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"meaningful\":\"interactive\",\"url\":\"https://www.amazon.com/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3?crid=2IIQ350CABWC7&keywords=galaxy%2Bz%2Bfold%2B7\",\"server\":\"www.amazon.com\",\"path\":\"/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3\",\"referrer\":\"\",\"title\":\"Amazon.com: Samsung Galaxy Z Fold7 Cell Phone, 512GB AI Smartphone, Unlocked Android, AI Photo Edits, Large Screen, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Blue Shadow : Cell Phones & Accessories\",\"transitionType\":\"hard\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\",\"pageTypeId\":\"B0F7JRKGH1\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"schemaId\":\"dpRpcx.CSALoggingSchema.5\",\"eventName\":\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalClicks.3DPlus\",\"valueToLog\":0,\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"d2z5n0-lumuk5-wv1qkz-9e61ak\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"producerId\":\"dp-rpcx\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"meaningful\":\"interactive\",\"url\":\"https://www.amazon.com/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3?crid=2IIQ350CABWC7&keywords=galaxy%2Bz%2Bfold%2B7\",\"server\":\"www.amazon.com\",\"path\":\"/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3\",\"referrer\":\"\",\"title\":\"Amazon.com: Samsung Galaxy Z Fold7 Cell Phone, 512GB AI Smartphone, Unlocked Android, AI Photo Edits, Large Screen, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Blue Shadow : Cell Phones & Accessories\",\"transitionType\":\"hard\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\",\"pageTypeId\":\"B0F7JRKGH1\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"schemaId\":\"dpRpcx.CSALoggingSchema.5\",\"eventName\":\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalInvalidClicks.ALL\",\"valueToLog\":0,\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"yvcy5q-ntfst2-p5sp0h-gx4w9d\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"producerId\":\"dp-rpcx\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"meaningful\":\"interactive\",\"url\":\"https://www.amazon.com/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3?crid=2IIQ350CABWC7&keywords=galaxy%2Bz%2Bfold%2B7\",\"server\":\"www.amazon.com\",\"path\":\"/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3\",\"referrer\":\"\",\"title\":\"Amazon.com: Samsung Galaxy Z Fold7 Cell Phone, 512GB AI Smartphone, Unlocked Android, AI Photo Edits, Large Screen, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Blue Shadow : Cell Phones & Accessories\",\"transitionType\":\"hard\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\",\"pageTypeId\":\"B0F7JRKGH1\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"schemaId\":\"dpRpcx.CSALoggingSchema.5\",\"eventName\":\"twisterPlus.desktop.invalidVariantMetrics.twister.landing.invalid.onlyNonSlotted.totalInvalidClicks.3DPlus\",\"valueToLog\":0,\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"uhprn1-vubhcz-y9w2kv-k99o8y\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"producerId\":\"dp-rpcx\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"meaningful\":\"interactive\",\"url\":\"https://www.amazon.com/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3?crid=2IIQ350CABWC7&keywords=galaxy%2Bz%2Bfold%2B7\",\"server\":\"www.amazon.com\",\"path\":\"/Samsung-Smartphone-Unlocked-Manufacturer-Warranty/dp/B0F7JRKGH1/ref=sr_1_3\",\"referrer\":\"\",\"title\":\"Amazon.com: Samsung Galaxy Z Fold7 Cell Phone, 512GB AI Smartphone, Unlocked Android, AI Photo Edits, Large Screen, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Blue Shadow : Cell Phones & Accessories\",\"transitionType\":\"hard\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\",\"pageTypeId\":\"B0F7JRKGH1\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"messageId\":\"a06hag-tfhzsy-f6gh84-pw2qmv\",\"schemaId\":\"csa.InternalCounters.3\",\"c\":{\"CSA.Content.Base.Widgets.Instrumented\":{\"f\":680},\"CSA.Content.Base.Widgets.Registered\":{\"f\":688},\"CSA.Content.Base.Widgets.DeRegistered\":{\"f\":9},\"CSA.Content.Base.Widgets.ReRegistered\":{\"f\":1}},\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"lob\":\"1\",\"producerId\":\"csa\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"messageId\":\"8q6c8b-vbkjek-j4idnq-eyuwdh\",\"schemaId\":\"csa.ContentInteractionsSummary.2\",\"w\":{\"fcz5qq-x5cs03-jkolak-4i24jz\":{\"it0\":10840,\"it50\":6216,\"it100\":6216},\"cww4vx-i82kjf-dne58j-detq4u\":{\"it0\":10840},\"1br0w5-94yb6r-j65io8-3ahmmt\":{\"it0\":10840,\"it50\":6215,\"it100\":6215},\"j1sl72-zgh2il-u2e9zu-tpxo0w\":{\"it0\":10840,\"it50\":6215,\"it100\":6215},\"k15kg2-jk02wg-9a52mq-hw0ula\":{\"it0\":6216,\"it50\":6216,\"it100\":6216},\"q7ax7b-bmh800-xf4ijk-10qvj7\":{\"it0\":6216},\"7t00yc-pfk3am-62p7ab-azef4k\":{\"it0\":6216,\"it50\":3311,\"it100\":3311},\"kba4ql-vsqubu-uvdflr-7vijf\":{\"it0\":6215,\"it50\":6215,\"it100\":6215},\"13uo2u-aeq14j-wa3mj7-2mhc10\":{\"it0\":6215},\"q26jxz-cilpje-usetmm-raurmv\":{\"it0\":3311,\"it50\":3311},\"5ioem5-utcwzb-za20p4-vptt70\":{\"it0\":3310,\"it50\":3310,\"it100\":3310}},\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"lob\":\"1\",\"producerId\":\"csa\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"activity\":{\"scrollCounts\":2,\"reachedDepth\":2250,\"horizontalScrollDistance\":0,\"dwellTime\":25235,\"vScrollDirChanges\":0,\"clientTimeToFirstScroll\":19013},\"dimensions\":{\"availableScreenWidth\":1280,\"availableScreenHeight\":720,\"documentWidth\":1280,\"documentHeight\":9769,\"screenWidth\":1280,\"screenHeight\":720,\"viewportWidth\":1280,\"viewportHeight\":720},\"schemaId\":\"csa.PageInteractionsSummary.3\",\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"messageId\":\"utzt70-fszc2y-tmise3-q1jnbz\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"lob\":\"1\",\"producerId\":\"csa\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\"},\"session\":{\"id\":\"130-2355678-7410306\"}}},{\"messageId\":\"7k0gth-srd590-n8ox96-lct177\",\"schemaId\":\"csa.Metric.4\",\"metrics\":{\"totalBlockingTime\":0,\"totalBlockingTimeInclLCP\":212,\"maxBlockingTime\":-1},\"dimensions\":{},\"timestamp\":\"2026-12-13T02:36:44.847Z\",\"application\":\"Retail:Prod:www.amazon.com\",\"obfuscatedMarketplaceId\":\"ATVPDKIKX0DER\",\"lob\":\"1\",\"producerId\":\"csa\",\"entities\":{\"page\":{\"id\":\"csh6wt-87hi53-3rk38w-gq2790\",\"requestId\":\"3Z90QJYST5TAFTMAYDH9\",\"pageType\":\"Detail\",\"subPageType\":\"Glance\"},\"session\":{\"id\":\"130-2355678-7410306\"}}}],\"sourceGroup\":\"com.amazon.csm.csa.prod\"}"
                 },
                 {
-                    "name": "csa-ctoken-E7FJK0BR7VRT63KHC01Q",
-                    "value": "1797051782441"
-                },
-                {
-                    "name": "csa-ctoken-6XH1GTTZ370AD64SCZ55",
-                    "value": "1797052434607"
+                    "name": "csa-tabbed-browsing",
+                    "value": "{\"lastActive\":{\"visible\":true,\"pid\":\"lljoo5-m1lr7b-czr3a0-bktocy\",\"tid\":\"lljoo5-m1lr7b-czr3a0-bktocy\",\"ent\":{\"rid\":\"Q0231HVWYT3B0TCNX9N6\",\"ety\":\"Detail\",\"esty\":\"Glance\"}},\"lastInteraction\":{},\"time\":1797129381507,\"initialized\":true}"
                 },
                 {
                     "name": "vse_brila_cc_status",
                     "value": "disabled"
                 },
                 {
-                    "name": "csa-ctoken-1C8X7GXNQ6WB3M8GPV05",
-                    "value": "1797052687525"
+                    "name": "aws_waf_referrer",
+                    "value": "{\"referrer\":\"\"}"
                 },
                 {
-                    "name": "csa-ctoken-AXVNEJDT0TFKK57ZW0GT",
-                    "value": "1797052057226"
+                    "name": "awswaf_token_refresh_timestamp",
+                    "value": "1781483059041"
                 },
                 {
-                    "name": "csa-ctoken-HQPDQ0RQZZE7J2V45BC8",
-                    "value": "1797051934567"
+                    "name": "csm-hit",
+                    "value": "tb:s-3Z90QJYST5TAFTMAYDH9|1797129379727&t:1797129381497&adb:adblk_no"
                 },
                 {
-                    "name": "csa-ctoken-VK2B8NRY8KRQ8JFNXEJ9",
-                    "value": "1797051885368"
+                    "name": "csa-ctoken-3Z90QJYST5TAFTMAYDH9",
+                    "value": "1797132981506"
                 },
                 {
-                    "name": "csa-ctoken-8STMZJF25N319T3MC8GQ",
-                    "value": "1797052534168"
-                },
-                {
-                    "name": "csa-ctoken-XPAPVAEA183D3B6V1DNF",
-                    "value": "1797052560375"
-                },
-                {
-                    "name": "csa-ctoken-RRCVNK9BN69DJYJPNJJ4",
-                    "value": "1797052663073"
-                },
-                {
-                    "name": "csa-ctoken-AGV97KR941SS9J4SARGW",
-                    "value": "1797052818380"
-                },
-                {
-                    "name": "csa-ctoken-VMY1Z3HH7VA3HPWEQ20Z",
-                    "value": "1797051957878"
-                },
-                {
-                    "name": "csa-ctoken-FTSXASBFGQSMQXTXXNNK",
-                    "value": "1797052714254"
-                },
-                {
-                    "name": "csa-ctoken-JHM20PN40F5P8J4NM2MW",
-                    "value": "1797052106087"
-                },
-                {
-                    "name": "csa-ctoken-3G6H11W3MGEA1K3WTPS5",
-                    "value": "1797052358412"
-                },
-                {
-                    "name": "csa-ctoken-QXFH5GR29HBGGK2M9BJN",
-                    "value": "1797052007376"
-                },
-                {
-                    "name": "csa-ctoken-KCE814K57S2P3NR8NTSR",
-                    "value": "1797052307957"
+                    "name": "rx-pnt",
+                    "value": "1797129379|1"
                 }
             ]
         },
